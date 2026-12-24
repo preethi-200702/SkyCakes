@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  /* Sky & Cloud Colour System */
+  --color-cloud-50: #fbf9f6;
+  --color-cloud-100: #f4efe7;
+  --color-cloud-200: #e8dfd3;
+
+  --color-sky-50: #f1f7fc;
+  --color-sky-100: #dfeef9;
+  --color-sky-200: #bbddf2;
+  --color-sky-300: #8ec5e8;
+  --color-sky-500: #4f8fc0;
+  --color-sky-700: #2d5e87;
+  --color-sky-900: #162c42;
+
+  --color-blush-100: #f8e8e4;
+  --color-blush-300: #e5b7b0;
+  --color-blush-400: #d48d84;
+
+  --color-gold-400: #c8a260;
+
+  /* Typography */
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  /* Soft Atmospheric Shadows */
+  --shadow-cloud: 0 18px 45px -15px rgba(22, 44, 66, 0.08);
+  --shadow-soft: 0 8px 24px -8px rgba(45, 94, 135, 0.1);
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-cloud-50);
+    color: var(--color-sky-900);
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Subtle editorial sky gradient utility */
+.bg-sky-horizon {
+  background: linear-gradient(
+    165deg,
+    var(--color-sky-50) 0%,
+    var(--color-cloud-50) 55%,
+    rgba(248, 232, 228, 0.45) 100%
+  );
+}
+
+/* Signature Motion & Surface Identity: Liquid Glass */
+.liquid-glass {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.78) 0%,
+    rgba(241, 247, 252, 0.62) 100%
+  );
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  box-shadow:
+    0 18px 40px -16px rgba(22, 44, 66, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+/* Signature Motion: Flavour Spin (respects reduced motion) */
+@media (prefers-reduced-motion: no-preference) {
+  .flavour-spin-hover {
+    transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .group:hover .flavour-spin-hover,
+  .flavour-spin-hover:hover {
+    transform: rotate(8deg) scale(1.04);
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "brand": "SkyCakes",
+  "note": "Original local visual assets replacing third-party Pinterest references (which were HTTP 200 accessible but not bundled to respect creator copyright). Decorative assets only — not database products.",
+  "assets": [
+    {
+      "filename": "hero-cloud-cake.jpg",
+      "path": "/images/hero-cloud-cake.jpg",
+      "category": "hero",
+      "usage": "Homepage HeroSection focal cake",
+      "alt": "Two-tier pastel sky-blue and cream buttercream cake topped with spun sugar clouds and fresh figs"
+    },
+    {
+      "filename": "custom-cake-atelier.jpg",
+      "path": "/images/custom-cake-atelier.jpg",
+      "category": "atelier",
+      "usage": "Homepage ExperienceSection & BookFlip atelier spread",
+      "alt": "SkyCakes pastry atelier workbench with meringue clouds, pastel frosting bowls, and a hand-frosted tiered sponge cake"
+    },
+    {
+      "filename": "sky-vanilla-berry-cake.jpg",
+      "path": "/images/skycakes/cakes/sky-vanilla-berry-cake.jpg",
+      "category": "cakes",
+      "usage": "FlavourSpin showcase & BookFlip story page",
+      "alt": "Overhead view of a sky-blue and cream chiffon cake topped with blueberries and white blossoms"
+    },
+    {
+      "filename": "chocolate-ganache-pour-cake.jpg",
+      "path": "/images/skycakes/cakes/chocolate-ganache-pour-cake.jpg",
+      "category": "cakes",
+      "usage": "FlavourSpin showcase & PourScroll ganache transition",
+      "alt": "Overhead view of a dark chocolate ganache drip cake with gold leaf flakes"
+    },
+    {
+      "filename": "blush-strawberry-chiffon.jpg",
+      "path": "/images/skycakes/cakes/blush-strawberry-chiffon.jpg",
+      "category": "cakes",
+      "usage": "FlavourSpin showcase & BookFlip story page",
+      "alt": "Overhead view of a blush pink strawberry cream cake with meringue kisses"
+    },
+    {
+      "filename": "matcha-cloud-entremet.jpg",
+      "path": "/images/skycakes/cakes/matcha-cloud-entremet.jpg",
+      "category": "cakes",
+      "usage": "FlavourSpin showcase & BookFlip story page",
+      "alt": "Overhead view of a pastel matcha and vanilla cream cake with white chocolate curls"
+    },
+    {
+      "filename": "lemon-meringue-sky-tart.jpg",
+      "path": "/images/skycakes/collections/lemon-meringue-sky-tart.jpg",
+      "category": "collections",
+      "usage": "BookFlip collection showcase",
+      "alt": "Toasted meringue cloud tart with lemon curd and candied citrus peel on marble"
+    },
+    {
+      "filename": "meringue-cloud-backdrop.jpg",
+      "path": "/images/skycakes/backgrounds/meringue-cloud-backdrop.jpg",
+      "category": "backgrounds",
+      "usage": "BrandIntro / PourScroll decorative backdrop",
+      "alt": "Pastel sky-blue and cream whipped buttercream swirls with meringue clouds"
+    }
+  ]
+}
